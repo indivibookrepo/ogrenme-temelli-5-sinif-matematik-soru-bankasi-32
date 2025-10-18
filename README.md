@@ -1,0 +1,1 @@
+# ogrenme-temelli-5-sinif-matematik-soru-bankasi-32
